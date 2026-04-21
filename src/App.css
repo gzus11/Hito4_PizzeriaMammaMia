@@ -182,3 +182,14 @@
     border-right-color: var(--border);
   }
 }
+
+.ingredientes-lista {
+  display: inline-block; 
+  text-align: left;      
+  padding-left: 20px;   
+}
+
+
+.padre-contenedor {
+  text-align: center;    
+}

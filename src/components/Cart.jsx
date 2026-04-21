@@ -2,15 +2,15 @@ import { useState } from "react";
 import { pizzaCart } from "../pizzas";
 
 const Cart = () => {
-  const [cart, setCart] = useState(pizzaCart); // Hook useState para el carrito [cite: 6, 99]
+  const [cart, setCart] = useState(pizzaCart); // useState para el carrito 
 
   const updateCount = (id, step) => {
     setCart(cart.map(item => 
       item.id === id ? { ...item, count: item.count + step } : item
-    ).filter(item => item.count > 0)); // Elimina si la cantidad es 0 [cite: 6, 96]
+    ).filter(item => item.count > 0)); // Elimina si la cantidad es 0 
   };
 
-  const total = cart.reduce((acc, item) => acc + (item.price * item.count), 0); // Cálculo del total [cite: 6, 97]
+  const total = cart.reduce((acc, item) => acc + (item.price * item.count), 0); // Cálculo del total 
 
   return (
     <div className="container mt-5 p-4 bg-white rounded shadow-sm" style={{ maxWidth: "800px" }}>

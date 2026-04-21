@@ -1,20 +1,26 @@
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
-import Cart from "./components/Cart";
+import Pizza from "./components/Pizza"; // nuevo componente
 // import Home from "./components/Home"; 
 // import LoginPage from "./components/Login";
 // import RegisterPage from "./components/Register";
+// import Cart from "./components/Cart"; // 
 
 const App = () => {
   return (
     <div className="d-flex flex-column min-vh-100 bg-light">
       <Navbar />
       <main className="flex-grow-1">
-         {/*<Home />*/} 
-         {/*Se puedes ir intercambiando estos dos: RegisterPage y LoginPage para probarlos */}
-         {/*<RegisterPage />*/} 
-         {/*<LoginPage />*/} 
-        <Cart />
+         {/* 3. Se deja visible solo <Pizza /> */}
+         
+         {/* <Home /> */} 
+         
+         {/* <RegisterPage /> */} 
+         {/* <LoginPage /> */} 
+         
+         <Pizza /> {/* componente para consumo http://localhost:5000/api/pizzas/p001 */}
+
+         {/* <Cart /> */}
       </main>
       <Footer />
     </div>
